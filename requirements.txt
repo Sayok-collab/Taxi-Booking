@@ -1,0 +1,18 @@
+# Taxi Booking System Requirements
+# 
+# This project uses only Python standard library modules:
+# - tkinter (GUI framework) - comes with Python
+# - sqlite3 (database) - comes with Python
+# - hashlib (password hashing) - comes with Python
+# - datetime (date/time handling) - comes with Python
+# - re (regular expressions) - comes with Python
+# - random (for sample data) - comes with Python
+#
+# No additional packages need to be installed!
+# Just run: python main.py
+
+# If you're on Linux and tkinter is not available, install it with:
+# sudo apt-get install python3-tk
+
+# Python version requirement:
+# Python >= 3.7
